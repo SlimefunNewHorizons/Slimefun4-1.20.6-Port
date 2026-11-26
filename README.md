@@ -4,6 +4,13 @@
 > **Créditos y licencia.** Port y mantenimiento por [JackStar6677-1](https://github.com/JackStar6677-1) y [DrakesCraft Labs](https://github.com/SlimefunNewHorizons). Autores originales (segun plugin.yml; verificacion del upstream pendiente): The Slimefun 4 Community. Licencia: **GNU General Public License v3.0**. Detalle en [docs/UPSTREAM_ATTRIBUTION.md](docs/UPSTREAM_ATTRIBUTION.md).
 <!-- credits:end -->
 
+<!-- legacy-notice:start -->
+> [!WARNING]
+> **Legacy / Superseded Repository (Not Archived)**
+> **EN:** Historical Slimefun4 port targeting Minecraft 1.20.6. Active development has moved to [SlimefunNewHorizons/Slimefun6](https://github.com/SlimefunNewHorizons/Slimefun6) (`1.21 → 26.2`, Java 25). This repository is intentionally kept unarchived for historical reference, upstream attribution, and git history.
+>
+> **ES:** Port histórico de Slimefun4 orientado a Minecraft 1.20.6. El desarrollo activo continúa en [SlimefunNewHorizons/Slimefun6](https://github.com/SlimefunNewHorizons/Slimefun6) (`1.21 → 26.2`, Java 25). Este repositorio se mantiene intencionalmente sin archivar como referencia histórica, atribución upstream e historial de git.
+<!-- legacy-notice:end -->
 # Drakes Slimefun 1.20.6 Port
 
 > ### 🏰 ¡Únete a la Comunidad Oficial de DrakesCraft!
